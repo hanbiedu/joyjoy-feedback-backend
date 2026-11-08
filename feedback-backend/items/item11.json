@@ -613,5 +613,619 @@
         }
       ]
     }
+  },
+  "11-2": {
+    "item1": {
+      "domain": "cognition",
+      "skill": "classification",
+      "subSkills": [
+        "matching",
+        "category_recognition"
+      ],
+      "observableBehaviors": [
+        "match_seafood_card_to_model",
+        "search_for_matching_seafood_model",
+        "place_model_on_matching_card"
+      ],
+      "difficulty": 2,
+      "line1": "해산물 그림과 같은 모형 찾아보기",
+      "line2": "해산물 플래시카드를 보고 같은 모형을 찾거나 그림 위에 올려보며 그림과 모형의 대응을 살펴봅니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 그림과 모형을 가까이 보여주면 시선을 두고 함께 살펴봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 그림 이름을 말하며 가리키면 그림이나 모형 쪽으로 시선을 옮깁니다."
+        },
+        {
+          "value": 3,
+          "label": "교사가 두 모형을 그림 가까이에 놓으면 그림과 모형을 번갈아 바라봅니다."
+        },
+        {
+          "value": 4,
+          "label": "교사가 두 모형 중 하나를 가리키며 제안하면 같은 모형을 바라보거나 손을 뻗습니다."
+        },
+        {
+          "value": 5,
+          "label": "그림을 살펴본 뒤 같은 해산물 모형을 골라봅니다."
+        },
+        {
+          "value": 6,
+          "label": "그림과 모형을 번갈아 살펴보며 일치하는 모형을 찾아 놓습니다."
+        },
+        {
+          "value": 7,
+          "label": "여러 모형 중 그림과 같은 해산물을 찾아 그림 위에 올립니다."
+        },
+        {
+          "value": 8,
+          "label": "플래시카드의 그림을 살펴보고 알맞은 모형을 찾아 스스로 짝지어 놓습니다."
+        }
+      ]
+    },
+    "item2": {
+      "domain": "sensory",
+      "skill": "tactile",
+      "subSkills": [
+        "tactile_exploration",
+        "texture_response",
+        "pressure_exploration"
+      ],
+      "observableBehaviors": [
+        "touch_seafood_models",
+        "explore_seaweed_texture",
+        "press_and_lift_seaweed"
+      ],
+      "difficulty": 2,
+      "line1": "해산물과 해조류의 촉감 살펴보기",
+      "line2": "해산물 모형과 미역, 다시마, 바다포도를 만지고 누르거나 들어 올리며 촉감과 모양을 탐색합니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 해산물이나 해조류를 보여주면 바라보며 탐색합니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 손등에 재료를 살짝 대어주면 재료를 바라보거나 손을 움직입니다."
+        },
+        {
+          "value": 3,
+          "label": "교사가 재료를 손 가까이에 놓으면 손끝으로 잠시 접촉합니다."
+        },
+        {
+          "value": 4,
+          "label": "교사의 말과 시범 후 재료를 손으로 만져봅니다."
+        },
+        {
+          "value": 5,
+          "label": "재료를 손바닥으로 만지거나 손가락으로 눌러봅니다."
+        },
+        {
+          "value": 6,
+          "label": "재료를 만지고 들어 올리며 촉감을 살펴봅니다."
+        },
+        {
+          "value": 7,
+          "label": "여러 재료를 번갈아 만지고 눌러 촉감 차이를 살펴봅니다."
+        },
+        {
+          "value": 8,
+          "label": "재료를 스스로 선택해 만지고 누르거나 들어 올리며 탐색을 이어갑니다."
+        }
+      ]
+    },
+    "item3": {
+      "domain": "motor",
+      "skill": "fine_motor",
+      "subSkills": [
+        "manipulation",
+        "grasp_release",
+        "finger_control"
+      ],
+      "observableBehaviors": [
+        "cut_play_fish_with_toy_knife",
+        "turn_seafood_with_spatula",
+        "place_seafood_on_plate"
+      ],
+      "difficulty": 2,
+      "line1": "놀이 도구로 생선 썰고 해산물 뒤집기",
+      "line2": "놀이용 칼로 생선 모형을 썰고 뒤집개로 석쇠 위 해산물 모형을 뒤집어 접시에 담습니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 도구와 해산물을 보여주면 바라보며 움직임을 살펴봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 손에 도구를 쥐여주면 잠시 잡고 교사의 도움으로 움직입니다."
+        },
+        {
+          "value": 3,
+          "label": "교사의 손 위에 손을 포개어 도구를 누르거나 밀어봅니다."
+        },
+        {
+          "value": 4,
+          "label": "교사의 시범 후 도구를 잡아 생선이나 석쇠에 가져갑니다."
+        },
+        {
+          "value": 5,
+          "label": "도구로 생선 모형을 누르거나 석쇠 위 모형을 건드립니다."
+        },
+        {
+          "value": 6,
+          "label": "도구를 움직여 생선 모형을 자르거나 해산물을 뒤집어봅니다."
+        },
+        {
+          "value": 7,
+          "label": "생선을 썬 뒤 해산물을 뒤집어 접시에 옮기는 동작을 이어갑니다."
+        },
+        {
+          "value": 8,
+          "label": "도구를 조절해 생선을 썰고 해산물을 뒤집어 접시에 담습니다."
+        }
+      ]
+    },
+    "item4": {
+      "domain": "social",
+      "skill": "role_play",
+      "subSkills": [
+        "pretend_action",
+        "role_understanding",
+        "role_switching"
+      ],
+      "observableBehaviors": [
+        "offer_fish_for_sale",
+        "give_fish_to_teacher",
+        "participate_in_fish_market_role_play"
+      ],
+      "difficulty": 2,
+      "line1": "교사와 생선장사 놀이 주고받기",
+      "line2": "생선장사 놀이에서 생선을 건네거나 받으며 교사와 손님과 판매자 역할을 주고받습니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 생선장사 놀이를 제안하면 놀이 재료를 바라보며 함께합니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 생선이나 접시를 건네면 받거나 가까이 가져갑니다."
+        },
+        {
+          "value": 3,
+          "label": "교사가 손님 역할로 손을 내밀면 생선 모형을 바라보거나 손을 뻗습니다."
+        },
+        {
+          "value": 4,
+          "label": "교사의 도움을 받아 생선 모형을 접시에 담거나 건넵니다."
+        },
+        {
+          "value": 5,
+          "label": "교사가 생선을 요청하면 생선 모형을 손님 쪽으로 옮겨봅니다."
+        },
+        {
+          "value": 6,
+          "label": "생선을 건네거나 받으며 교사의 역할놀이에 응합니다."
+        },
+        {
+          "value": 7,
+          "label": "손님과 판매자 역할을 바꾸며 생선을 주고받습니다."
+        },
+        {
+          "value": 8,
+          "label": "상황에 맞춰 생선을 사고파는 행동을 이어가며 역할을 주고받습니다."
+        }
+      ]
+    },
+    "item5": {
+      "domain": "motor",
+      "skill": "hand_eye_coordination",
+      "subSkills": [
+        "reaching",
+        "placement_control",
+        "object_targeting"
+      ],
+      "observableBehaviors": [
+        "put_seaweed_into_water",
+        "scoop_seaweed_with_net",
+        "lift_seaweed_from_water"
+      ],
+      "difficulty": 2,
+      "line1": "물에 해조류 넣고 손이나 뜰채로 건지기",
+      "line2": "해조류를 물에 넣고 움직임을 살핀 뒤 손이나 뜰채로 건져 올립니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 해조류를 물에 넣으면 물통과 움직임을 바라봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 뜰채를 손 가까이에 두면 손을 뻗거나 잡아봅니다."
+        },
+        {
+          "value": 3,
+          "label": "교사의 도움으로 손이나 뜰채를 물 가까이 움직입니다."
+        },
+        {
+          "value": 4,
+          "label": "교사의 시범을 본 뒤 손이나 뜰채를 물에 넣어봅니다."
+        },
+        {
+          "value": 5,
+          "label": "손이나 뜰채로 물속 해조류에 닿아봅니다."
+        },
+        {
+          "value": 6,
+          "label": "손이나 뜰채로 해조류를 잡거나 건져 올려봅니다."
+        },
+        {
+          "value": 7,
+          "label": "해조류를 물에 넣은 뒤 손이나 뜰채로 반복해 건져봅니다."
+        },
+        {
+          "value": 8,
+          "label": "물속 해조류의 움직임을 살피고 손이나 뜰채로 스스로 건져 올립니다."
+        }
+      ]
+    },
+    "item6": {
+      "domain": "cognition",
+      "skill": "attention",
+      "subSkills": [
+        "visual_attention",
+        "selective_attention",
+        "sustained_attention"
+      ],
+      "observableBehaviors": [
+        "look_at_seafood_background",
+        "attend_to_flashcards",
+        "locate_named_seafood_picture"
+      ],
+      "difficulty": 2,
+      "line1": "배경판과 플래시카드에서 해산물 그림 살펴보기",
+      "line2": "수산시장 배경판과 플래시카드에 제시된 해산물 그림을 바라보거나 가리키고 관심 있는 그림을 살펴봅니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 배경판이나 카드를 보여주면 자료를 바라봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 해산물 그림을 가리키면 그림 쪽으로 시선을 옮깁니다."
+        },
+        {
+          "value": 3,
+          "label": "교사가 그림 이름을 들려주면 카드나 배경판을 살펴봅니다."
+        },
+        {
+          "value": 4,
+          "label": "교사가 그림을 천천히 움직이면 시선으로 따라봅니다."
+        },
+        {
+          "value": 5,
+          "label": "관심 있는 해산물 그림에 시선을 두거나 손을 뻗습니다."
+        },
+        {
+          "value": 6,
+          "label": "배경판에서 교사가 말한 해산물 그림을 함께 찾아봅니다."
+        },
+        {
+          "value": 7,
+          "label": "플래시카드 여러 장을 살펴보며 관심 있는 그림을 가리킵니다."
+        },
+        {
+          "value": 8,
+          "label": "배경판과 플래시카드를 살펴보며 해산물 그림을 찾아 관심을 이어갑니다."
+        }
+      ]
+    }
+  },
+  "11-6": {
+    "item1": {
+      "domain": "cognition",
+      "skill": "classification",
+      "subSkills": [
+        "matching",
+        "category_recognition"
+      ],
+      "observableBehaviors": [
+        "match_seafood_picture_to_model",
+        "locate_crab_model_from_card",
+        "place_matching_model_on_card"
+      ],
+      "difficulty": 2,
+      "line1": "해산물 그림과 같은 모형 찾아 짝짓기",
+      "line2": "해산물 플래시카드를 살펴보고 같은 모형을 찾거나 그림 위에 놓으며 그림과 모형을 대응합니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 카드와 모형을 가까이 보여주면 함께 바라봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 카드 그림을 가리키면 그림이나 모형 쪽으로 시선을 옮깁니다."
+        },
+        {
+          "value": 3,
+          "label": "교사가 그림 이름을 말하며 두 모형을 보여주면 모형을 바라봅니다."
+        },
+        {
+          "value": 4,
+          "label": "교사가 같은 모형을 가리켜 제안하면 그 모형에 손을 뻗거나 가리킵니다."
+        },
+        {
+          "value": 5,
+          "label": "두 가지 모형 중 카드와 같은 것을 골라봅니다."
+        },
+        {
+          "value": 6,
+          "label": "카드와 모형을 번갈아 보며 같은 해산물을 찾아봅니다."
+        },
+        {
+          "value": 7,
+          "label": "여러 모형 중 그림과 같은 것을 찾아 카드 옆에 놓습니다."
+        },
+        {
+          "value": 8,
+          "label": "카드를 살펴보고 알맞은 모형을 찾아 그림 위에 스스로 놓습니다."
+        }
+      ]
+    },
+    "item2": {
+      "domain": "cognition",
+      "skill": "comparison",
+      "subSkills": [
+        "feature_comparison",
+        "shape_comparison",
+        "visual_comparison"
+      ],
+      "observableBehaviors": [
+        "notice_seafood_body_features",
+        "compare_seafood_shapes",
+        "identify_seafood_from_feature_clue"
+      ],
+      "difficulty": 2,
+      "line1": "해산물 특징을 살펴보고 알맞은 모형 찾기",
+      "line2": "집게, 껍데기, 지느러미, 길쭉하거나 구부러진 몸 등 특징을 살펴보고 설명에 맞는 해산물을 찾아봅니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 해산물 모형을 보여주면 모형을 바라봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 특징을 말하며 가리키면 해당 부분을 살펴봅니다."
+        },
+        {
+          "value": 3,
+          "label": "교사가 두 모형의 특징을 비교해 보여주면 모양을 번갈아 바라봅니다."
+        },
+        {
+          "value": 4,
+          "label": "교사가 집게나 껍데기를 짚어주면 해당 모형 쪽으로 손을 뻗습니다."
+        },
+        {
+          "value": 5,
+          "label": "교사가 말한 특징과 비슷한 모형을 두 가지 중에서 골라봅니다."
+        },
+        {
+          "value": 6,
+          "label": "길쭉함이나 집게 등 들은 특징을 살펴보고 알맞은 모형을 가리킵니다."
+        },
+        {
+          "value": 7,
+          "label": "여러 모형의 생김새를 비교해 설명에 맞는 해산물을 찾아봅니다."
+        },
+        {
+          "value": 8,
+          "label": "특징 설명을 듣고 모형을 살펴 알맞은 해산물을 스스로 찾아봅니다."
+        }
+      ]
+    },
+    "item3": {
+      "domain": "social",
+      "skill": "role_play",
+      "subSkills": [
+        "role_understanding",
+        "role_switching",
+        "pretend_action"
+      ],
+      "observableBehaviors": [
+        "count_requested_seafood",
+        "exchange_play_money_for_seafood",
+        "take_customer_or_vendor_role"
+      ],
+      "difficulty": 2,
+      "line1": "모형돈으로 해산물 수량을 세고 사고파는 역할놀이",
+      "line2": "사장님과 손님 역할을 맡아 주문한 해산물 수를 세고 모형돈과 해산물 모형을 주고받으며 역할을 바꾸어 놀이합니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 장사놀이 재료를 펼쳐 놓으면 함께 바라봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 해산물과 모형돈을 세고 주고받는 모습을 보여주면 살펴봅니다."
+        },
+        {
+          "value": 3,
+          "label": "교사가 손님 역할로 해산물 수량을 말하면 모형 쪽으로 손을 뻗습니다."
+        },
+        {
+          "value": 4,
+          "label": "교사의 도움을 받아 해산물 모형이나 모형돈을 건네고 받아봅니다."
+        },
+        {
+          "value": 5,
+          "label": "요청받은 해산물을 하나씩 세거나 모형돈을 주고받아봅니다."
+        },
+        {
+          "value": 6,
+          "label": "주문에 맞춰 해산물 수를 세고 모형돈을 건네거나 받아봅니다."
+        },
+        {
+          "value": 7,
+          "label": "사장님과 손님 역할을 바꾸어 수량을 세며 해산물과 모형돈을 주고받습니다."
+        },
+        {
+          "value": 8,
+          "label": "주문한 해산물 수를 맞춰 세고 모형돈을 주고받으며 역할놀이를 이어갑니다."
+        }
+      ]
+    },
+    "item4": {
+      "domain": "motor",
+      "skill": "fine_motor",
+      "subSkills": [
+        "manipulation",
+        "grasp_release",
+        "finger_control"
+      ],
+      "observableBehaviors": [
+        "place_seafood_on_play_grill",
+        "turn_seafood_with_spatula",
+        "draw_sea_scene_on_large_paper"
+      ],
+      "difficulty": 2,
+      "line1": "석쇠와 전지에서 도구를 조절해 활동하기",
+      "line2": "놀이용 뒤집개로 해산물 모형을 옮기거나 크레용으로 전지에 바다와 바닷속 친구를 그리며 손의 움직임을 조절합니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 석쇠와 뒤집개, 전지와 크레용을 보여주면 함께 바라봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 해산물을 뒤집거나 전지에 그리는 모습을 보여주면 살펴봅니다."
+        },
+        {
+          "value": 3,
+          "label": "교사가 도구를 손 가까이에 두면 손을 뻗거나 잡아봅니다."
+        },
+        {
+          "value": 4,
+          "label": "교사의 도움을 받아 해산물을 옮기거나 전지 위에 크레용을 움직여봅니다."
+        },
+        {
+          "value": 5,
+          "label": "뒤집개로 해산물 모형을 건드리거나 크레용으로 종이에 자국을 남겨봅니다."
+        },
+        {
+          "value": 6,
+          "label": "뒤집개를 움직여 해산물을 뒤집거나 크레용으로 물결 선을 그려봅니다."
+        },
+        {
+          "value": 7,
+          "label": "해산물을 올리고 뒤집는 동작을 이어가거나 전지에 바닷속 그림을 더해갑니다."
+        },
+        {
+          "value": 8,
+          "label": "도구와 크레용의 움직임을 조절해 해산물을 다루고 바다와 바닷속 친구를 표현합니다."
+        }
+      ]
+    },
+    "item5": {
+      "domain": "sensory",
+      "skill": "tactile",
+      "subSkills": [
+        "tactile_exploration",
+        "texture_response",
+        "pressure_exploration"
+      ],
+      "observableBehaviors": [
+        "touch_seaweed_samples",
+        "compare_seaweed_shapes_and_textures",
+        "press_and_lift_seaweed"
+      ],
+      "difficulty": 2,
+      "line1": "해조류의 모양과 촉감 비교하기",
+      "line2": "미역, 다시마, 바다포도를 만지고 눌러보며 길이와 넓이, 표면과 촉감의 차이를 살펴봅니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 해조류를 보여주면 바라보며 살펴봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 해조류를 손 가까이에 두면 손을 움직이거나 잠시 접촉합니다."
+        },
+        {
+          "value": 3,
+          "label": "교사의 시범 후 손끝으로 해조류를 살짝 만져봅니다."
+        },
+        {
+          "value": 4,
+          "label": "해조류를 손으로 만지거나 들어 올려봅니다."
+        },
+        {
+          "value": 5,
+          "label": "해조류를 눌러보거나 손바닥으로 만져 촉감을 살펴봅니다."
+        },
+        {
+          "value": 6,
+          "label": "미역과 다시마, 바다포도를 번갈아 만져봅니다."
+        },
+        {
+          "value": 7,
+          "label": "해조류를 만지고 눌러보며 길이와 표면의 차이를 살펴봅니다."
+        },
+        {
+          "value": 8,
+          "label": "여러 해조류를 스스로 살펴 만지고 눌러보며 모양과 촉감을 비교합니다."
+        }
+      ]
+    },
+    "item6": {
+      "domain": "motor",
+      "skill": "hand_eye_coordination",
+      "subSkills": [
+        "reaching",
+        "placement_control",
+        "object_targeting"
+      ],
+      "observableBehaviors": [
+        "put_seaweed_into_water",
+        "scoop_seaweed_with_net",
+        "lift_seaweed_from_water"
+      ],
+      "difficulty": 2,
+      "line1": "물속에 해조류를 넣고 뜰채로 건지기",
+      "line2": "해조류를 물에 넣고 움직임을 살핀 뒤 손이나 뜰채를 조절해 건져 올립니다.",
+      "options": [
+        {
+          "value": 1,
+          "label": "교사가 물통과 해조류를 보여주면 물통을 바라봅니다."
+        },
+        {
+          "value": 2,
+          "label": "교사가 해조류를 물에 넣으면 움직임을 바라봅니다."
+        },
+        {
+          "value": 3,
+          "label": "교사가 뜰채를 손 가까이에 두면 손을 뻗거나 잡아봅니다."
+        },
+        {
+          "value": 4,
+          "label": "교사의 도움을 받아 손이나 뜰채를 물 가까이 움직입니다."
+        },
+        {
+          "value": 5,
+          "label": "교사의 시범 후 손이나 뜰채를 물에 넣어봅니다."
+        },
+        {
+          "value": 6,
+          "label": "손이나 뜰채로 물속 해조류에 닿아봅니다."
+        },
+        {
+          "value": 7,
+          "label": "손이나 뜰채로 해조류를 잡거나 건져 올려봅니다."
+        },
+        {
+          "value": 8,
+          "label": "해조류를 물에 넣은 뒤 손이나 뜰채로 반복해 건져봅니다."
+        }
+      ]
+    }
   }
 }
