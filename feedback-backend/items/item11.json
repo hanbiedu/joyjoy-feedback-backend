@@ -924,9 +924,9 @@
   
   "11-3": {
     "item1": {
-      "domain": "cognition",
-      "skill": "attention",
-      "subSkills": ["visual_attention", "joint_attention", "sustained_attention"],
+      "domain": "social",
+      "skill": "joint_attention",
+      "subSkills": ["gaze_following", "shared_object_attention"],
       "observableBehaviors": ["look_at_pig_toy", "follow_point_to_snout", "locate_pig_snout"],
       "difficulty": 2,
       "line1": "① 아기 돼지의 얼굴과 코 살펴보기",
@@ -1459,6 +1459,609 @@
       {"value": 6, "label": "교사와 역할을 바꾼 뒤 손님이 되어 인사하고 전시된 작품을 살펴보았어요."},
       {"value": 7, "label": "손님 역할에서 궁금한 작품을 고르고, 모양이나 무늬에 대해 도예가에게 질문했어요."},
       {"value": 8, "label": "도예가일 때는 손님의 질문에 작품을 보여 주고, 손님일 때는 작품을 보고 질문하며 역할에 맞게 대화를 이어갔어요."}
+    ]
+  }
+},
+"11-4": {
+  "item1": {
+    "domain": "social",
+    "skill": "imitation",
+    "subSkills": [
+      "motor_imitation"
+    ],
+    "observableBehaviors": [
+      "watch_bee_wings",
+      "imitate_wing_flapping",
+      "pretend_to_fly"
+    ],
+    "difficulty": 2,
+    "line1": "① 윙윙! 꿀벌 날갯짓 흉내 내기",
+    "line2": "꿀벌 코스튬의 날개를 살펴보고 팔을 움직이며 날갯짓을 표현해 보았어요.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 날개를 흔들자 움직이는 날개를 바라보았어요."
+      },
+      {
+        "value": 2,
+        "label": "날개가 가까이 오자 손을 뻗어 만져 보았어요."
+      },
+      {
+        "value": 3,
+        "label": "교사가 팔을 벌리자 한쪽 팔을 들어 보았어요."
+      },
+      {
+        "value": 4,
+        "label": "교사의 날갯짓을 보며 팔을 위아래로 흔들었어요."
+      },
+      {
+        "value": 5,
+        "label": "교사가 “윙윙” 소리를 내자 스스로 날갯짓을 시작했어요."
+      },
+      {
+        "value": 6,
+        "label": "교사가 팔을 내린 뒤에도 날갯짓을 이어갔어요."
+      },
+      {
+        "value": 7,
+        "label": "날갯짓하다가 꽃 위에 손을 내려 꿀벌이 앉는 모습을 표현했어요."
+      },
+      {
+        "value": 8,
+        "label": "꽃 위에 잠시 앉았다가 다시 날아가는 꿀벌의 움직임을 스스로 이어갔어요."
+      }
+    ]
+  },
+  "item2": {
+    "domain": "motor",
+    "skill": "locomotion",
+    "subSkills": [
+      "directional_movement"
+    ],
+    "observableBehaviors": [
+      "turn_toward_flower",
+      "shift_weight_toward_flower",
+      "move_between_flowers"
+    ],
+    "difficulty": 2,
+    "line1": "② 붕붕! 꽃을 향해 몸 움직이기",
+    "line2": "앉거나 기거나 걸으며 꽃이 있는 쪽으로 몸의 방향을 바꾸어 보았어요.",
+    "options": [
+      {
+        "value": 1,
+        "label": "가까이 놓인 꽃을 향해 고개를 돌렸어요."
+      },
+      {
+        "value": 2,
+        "label": "교사가 옆에서 몸을 받쳐 주자 꽃 쪽으로 팔을 뻗었어요."
+      },
+      {
+        "value": 3,
+        "label": "손이 닿을 듯한 꽃을 향해 상체를 기울였어요."
+      },
+      {
+        "value": 4,
+        "label": "옆에 있는 꽃을 향해 스스로 몸을 돌렸어요."
+      },
+      {
+        "value": 5,
+        "label": "조금 떨어진 꽃에 닿으려고 스스로 자리를 옮겼어요."
+      },
+      {
+        "value": 6,
+        "label": "한 송이에 닿은 뒤 다른 쪽 꽃을 향해 방향을 바꾸었어요."
+      },
+      {
+        "value": 7,
+        "label": "두 꽃 사이를 오가며 꽃 앞에서 움직임을 멈추었어요."
+      },
+      {
+        "value": 8,
+        "label": "여러 꽃 중 가고 싶은 꽃을 골라 몸을 돌리고 차례로 찾아갔어요."
+      }
+    ]
+  },
+  "item3": {
+    "domain": "motor",
+    "skill": "hand_eye_coordination",
+    "subSkills": [
+      "object_targeting",
+      "placement_control"
+    ],
+    "observableBehaviors": [
+      "collect_honey_model",
+      "align_tool_with_cell",
+      "release_honey_into_cell"
+    ],
+    "difficulty": 2,
+    "line1": "③ 쏙쏙! 벌집에 꿀 모형 옮기기",
+    "line2": "노란 꿀 모형을 숟가락이나 집게로 옮기며 벌집 구멍에 맞춰 넣어 보았어요.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 꿀 모형을 담은 숟가락을 움직이자 시선으로 따라갔어요."
+      },
+      {
+        "value": 2,
+        "label": "교사와 숟가락을 함께 잡고 꿀 모형을 벌집까지 옮겼어요."
+      },
+      {
+        "value": 3,
+        "label": "꿀 모형이 담긴 숟가락을 받아 벌집 쪽으로 가져갔어요."
+      },
+      {
+        "value": 4,
+        "label": "교사가 구멍을 짚어 주자 그 위에서 숟가락을 기울였어요."
+      },
+      {
+        "value": 5,
+        "label": "빈 구멍을 바라보고 숟가락이나 집게에 담긴 꿀 모형을 스스로 넣었어요."
+      },
+      {
+        "value": 6,
+        "label": "꿀 모형이 구멍 옆에 떨어지자 다시 집어 넣었어요."
+      },
+      {
+        "value": 7,
+        "label": "직접 꿀 모형을 떠 올리거나 집은 뒤 빈 구멍까지 옮겨 넣었어요."
+      },
+      {
+        "value": 8,
+        "label": "벌집에 남은 빈 구멍을 찾아 도구의 위치를 바꾸며 여러 번 배달했어요."
+      }
+    ]
+  },
+  "item4": {
+    "domain": "sensory",
+    "skill": "tactile",
+    "subSkills": [
+      "tactile_exploration",
+      "texture_response"
+    ],
+    "observableBehaviors": [
+      "touch_syrup",
+      "lift_sticky_finger",
+      "separate_sticky_fingers"
+    ],
+    "difficulty": 2,
+    "line1": "④ 끈적끈적! 물엿의 촉감 탐색하기",
+    "line2": "물엿을 손끝으로 찍고 떼면서 손에 달라붙고 늘어나는 느낌을 경험해 보았어요.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 물엿을 손가락으로 찍었다 떼는 모습을 바라보았어요."
+      },
+      {
+        "value": 2,
+        "label": "숟가락 끝으로 물엿 표면을 살짝 건드렸어요."
+      },
+      {
+        "value": 3,
+        "label": "손끝에 물엿이 닿자 손을 들고 손가락 끝을 살펴보았어요."
+      },
+      {
+        "value": 4,
+        "label": "한 손가락으로 물엿을 콕 찍었다가 떼었어요."
+      },
+      {
+        "value": 5,
+        "label": "손가락을 다시 대고 떼는 동작을 여러 번 반복했어요."
+      },
+      {
+        "value": 6,
+        "label": "물엿이 묻은 엄지와 다른 손가락을 맞붙였다 벌렸어요."
+      },
+      {
+        "value": 7,
+        "label": "손가락을 조금씩 벌리며 그 사이에 늘어나는 물엿을 살펴보았어요."
+      },
+      {
+        "value": 8,
+        "label": "손끝으로 누르고 비비거나 손가락을 벌리는 등 동작을 바꾸며 촉감을 탐색했어요."
+      }
+    ]
+  },
+  "item5": {
+    "domain": "sensory",
+    "skill": "visual",
+    "subSkills": [
+      "visual_attention",
+      "visual_tracking"
+    ],
+    "observableBehaviors": [
+      "watch_syrup_drop",
+      "follow_syrup_stream",
+      "vary_spoon_height"
+    ],
+    "difficulty": 2,
+    "line1": "⑤ 주르륵! 물엿이 흐르는 모습 살펴보기",
+    "line2": "숟가락을 들어 기울이고 물엿이 줄처럼 이어지다가 방울로 떨어지는 모습을 살펴보았어요.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 들어 올린 숟가락 끝을 잠시 바라보았어요."
+      },
+      {
+        "value": 2,
+        "label": "물엿이 떨어지자 트레이 쪽으로 시선을 옮겼어요."
+      },
+      {
+        "value": 3,
+        "label": "숟가락 끝에서 트레이까지 이어지는 물엿 줄을 눈으로 따라갔어요."
+      },
+      {
+        "value": 4,
+        "label": "교사와 숟가락을 함께 기울이며 물엿이 떨어지는 모습을 바라보았어요."
+      },
+      {
+        "value": 5,
+        "label": "물엿이 담긴 숟가락을 스스로 기울여 흐르는 모습을 살펴보았어요."
+      },
+      {
+        "value": 6,
+        "label": "물엿 줄이 끊긴 뒤 다시 물엿을 떠서 흘려 보았어요."
+      },
+      {
+        "value": 7,
+        "label": "숟가락을 옆으로 옮기며 물엿이 떨어지는 자리를 눈으로 따라갔어요."
+      },
+      {
+        "value": 8,
+        "label": "숟가락을 낮게 들었다가 높이 들며 물엿 줄의 길이가 달라지는 모습을 살펴보았어요."
+      }
+    ]
+  },
+  "item6": {
+    "domain": "motor",
+    "skill": "fine_motor",
+    "subSkills": [
+      "finger_control",
+      "pincer_grasp",
+      "manipulation"
+    ],
+    "observableBehaviors": [
+      "stamp_petal_marks",
+      "place_flower_sticker",
+      "position_bee_sticker"
+    ],
+    "difficulty": 2,
+    "line1": "⑥ 콕콕! 꽃잎을 찍고 꿀벌 꽃밭 꾸미기",
+    "line2": "손가락과 도장으로 꽃잎을 찍고, 꽃밭 교재에 꽃과 꿀벌 스티커를 붙여 보았어요.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 손을 받쳐 주자 종이에 물감 자국을 남겼어요."
+      },
+      {
+        "value": 2,
+        "label": "교사와 함께 도장을 눌렀다가 들어 올렸어요."
+      },
+      {
+        "value": 3,
+        "label": "손가락이나 도장으로 종이를 눌러 스스로 자국을 찍었어요."
+      },
+      {
+        "value": 4,
+        "label": "찍힌 자국 옆으로 손을 옮겨 꽃잎을 한 번 더 찍었어요."
+      },
+      {
+        "value": 5,
+        "label": "찍고 싶은 자리를 고르며 여러 곳에 꽃잎을 표현했어요."
+      },
+      {
+        "value": 6,
+        "label": "꽃 스티커를 받아 고른 자리에 올리고 손끝으로 눌러 붙였어요."
+      },
+      {
+        "value": 7,
+        "label": "꽃 스티커를 붙인 뒤 꿀벌을 앉히고 싶은 꽃을 골라 그 위에 붙였어요."
+      },
+      {
+        "value": 8,
+        "label": "스티커 가장자리를 잡아 떼고 꽃과 꿀벌의 자리를 각각 정해 손끝으로 눌러 붙였어요."
+      }
+    ]
+  }
+},
+"11-8": {
+  "item1": {
+    "domain": "social",
+    "skill": "role_play",
+    "subSkills": [
+      "pretend_action",
+      "role_understanding"
+    ],
+    "observableBehaviors": [
+      "imitate_wing_flapping",
+      "land_on_flower",
+      "pretend_to_collect_nectar"
+    ],
+    "difficulty": 2,
+    "line1": "꿀벌의 날갯짓과 꽃꿀 모으기 표현하기",
+    "line2": "꿀벌이 되어 꽃으로 날아가고 꽃에 앉아 꽃꿀을 모으는 모습을 몸으로 표현합니다.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 꿀벌 날개를 흔들면 움직이는 날개를 바라봅니다."
+      },
+      {
+        "value": 2,
+        "label": "교사가 양팔로 날갯짓을 하면 팔이나 어깨를 움직입니다."
+      },
+      {
+        "value": 3,
+        "label": "교사의 동작을 보고 양팔을 벌려 날갯짓을 흉내 냅니다."
+      },
+      {
+        "value": 4,
+        "label": "교사가 꽃을 가리키면 날갯짓하며 꽃 쪽으로 움직입니다."
+      },
+      {
+        "value": 5,
+        "label": "꽃 앞에 멈춰 몸을 낮추며 꿀벌이 내려앉는 모습을 표현합니다."
+      },
+      {
+        "value": 6,
+        "label": "꽃에 내려앉은 뒤 꽃꿀을 모으는 동작을 이어갑니다."
+      },
+      {
+        "value": 7,
+        "label": "다음 꽃을 골라 날아가고 내려앉아 꽃꿀을 모으는 동작을 반복합니다."
+      },
+      {
+        "value": 8,
+        "label": "꽃 사이를 나는 동작과 꽃꿀을 모으는 동작을 스스로 연결해 꿀벌 놀이를 이어갑니다."
+      }
+    ]
+  },
+  "item2": {
+    "domain": "motor",
+    "skill": "hand_eye_coordination",
+    "subSkills": [
+      "object_targeting",
+      "placement_control"
+    ],
+    "observableBehaviors": [
+      "collect_honey_model",
+      "carry_honey_with_tool",
+      "release_honey_into_cell"
+    ],
+    "difficulty": 2,
+    "line1": "숟가락과 집게로 꿀 모형 배달하기",
+    "line2": "꽃에서 꿀 모형을 숟가락으로 뜨거나 집게로 집은 뒤 벌집 구멍까지 옮겨 담습니다.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 꽃에서 벌집으로 꿀 모형을 옮기면 시선으로 따라갑니다."
+      },
+      {
+        "value": 2,
+        "label": "교사가 숟가락이나 집게를 건네면 도구를 잡아봅니다."
+      },
+      {
+        "value": 3,
+        "label": "교사와 함께 도구를 움직여 꽃 위의 꿀 모형에 가져갑니다."
+      },
+      {
+        "value": 4,
+        "label": "교사의 도움을 받아 꿀 모형을 숟가락에 담거나 집게로 잡습니다."
+      },
+      {
+        "value": 5,
+        "label": "도구에 담긴 꿀 모형을 교사가 가리킨 벌집 구멍까지 옮깁니다."
+      },
+      {
+        "value": 6,
+        "label": "꿀 모형을 직접 뜨거나 집어 구멍 위에서 내려놓습니다."
+      },
+      {
+        "value": 7,
+        "label": "벌집 구멍의 위치에 맞춰 숟가락을 기울이거나 집게를 벌려 꿀 모형을 넣습니다."
+      },
+      {
+        "value": 8,
+        "label": "꽃에서 꿀 모형을 모아 빈 구멍을 찾아가며 도구로 여러 차례 배달합니다."
+      }
+    ]
+  },
+  "item3": {
+    "domain": "sensory",
+    "skill": "tactile",
+    "subSkills": [
+      "tactile_exploration",
+      "texture_response"
+    ],
+    "observableBehaviors": [
+      "touch_syrup",
+      "separate_sticky_fingers",
+      "let_syrup_flow_from_spoon"
+    ],
+    "difficulty": 2,
+    "line1": "물엿의 끈적임과 늘어나는 모습 탐색하기",
+    "line2": "손끝에 물엿을 묻혔다 떼고 숟가락으로 떠서 흘리며 물엿이 달라붙거나 늘어나는 모습을 살펴봅니다.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 물엿을 떠서 흘리면 숟가락 끝을 바라봅니다."
+      },
+      {
+        "value": 2,
+        "label": "교사가 물엿을 가까이 두면 손끝이나 숟가락 끝으로 살짝 건드립니다."
+      },
+      {
+        "value": 3,
+        "label": "교사의 시범을 보고 손가락으로 물엿을 찍었다 뗍니다."
+      },
+      {
+        "value": 4,
+        "label": "물엿이 묻은 손가락을 맞대었다가 벌리며 손끝 사이를 살펴봅니다."
+      },
+      {
+        "value": 5,
+        "label": "숟가락으로 물엿을 떠서 기울이고 흘러내리는 줄을 바라봅니다."
+      },
+      {
+        "value": 6,
+        "label": "물엿 줄이 끊어지면 다시 떠서 흘리며 늘어나는 모습을 살펴봅니다."
+      },
+      {
+        "value": 7,
+        "label": "숟가락을 낮게 들거나 높이 들며 물엿 줄의 길이가 달라지는 모습을 살펴봅니다."
+      },
+      {
+        "value": 8,
+        "label": "손가락 사이를 벌리거나 숟가락을 들어 올리는 거리를 스스로 바꾸며 물엿이 이어지고 끊어지는 모습을 탐색합니다."
+      }
+    ]
+  },
+  "item4": {
+    "domain": "cognition",
+    "skill": "spatial_reasoning",
+    "subSkills": [
+      "direction_understanding",
+      "spatial_relationship"
+    ],
+    "observableBehaviors": [
+      "trace_hexagon_edges",
+      "align_hexagon_sides",
+      "extend_honeycomb_pattern"
+    ],
+    "difficulty": 2,
+    "line1": "육각형의 변을 맞대어 벌집 구성하기",
+    "line2": "육각형의 테두리를 따라가고 곧은 변끼리 맞대어 방이 이어진 벌집을 만듭니다.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 육각형 조각을 보여주면 조각을 바라봅니다."
+      },
+      {
+        "value": 2,
+        "label": "교사가 모서리에서 손을 멈추거나 변을 따라 움직이면 그 부분을 살펴봅니다."
+      },
+      {
+        "value": 3,
+        "label": "교사를 따라 손가락으로 육각형의 테두리를 짚어봅니다."
+      },
+      {
+        "value": 4,
+        "label": "교사가 짚어 준 자리에 두 번째 조각을 가져다 놓습니다."
+      },
+      {
+        "value": 5,
+        "label": "두 조각의 곧은 변이 만나도록 한 조각을 밀어봅니다."
+      },
+      {
+        "value": 6,
+        "label": "조각의 방향이 맞지 않으면 돌려서 두 변을 맞댑니다."
+      },
+      {
+        "value": 7,
+        "label": "이어 붙일 자리를 골라 새 조각의 변을 맞대며 벌집을 넓힙니다."
+      },
+      {
+        "value": 8,
+        "label": "여러 육각형을 스스로 돌려 변끼리 이어 붙이고 완성한 방에 노란 꿀 모형을 채웁니다."
+      }
+    ]
+  },
+  "item5": {
+    "domain": "sensory",
+    "skill": "visual",
+    "subSkills": [
+      "feature_detection",
+      "visual_search"
+    ],
+    "observableBehaviors": [
+      "locate_flower_in_painting",
+      "compare_petal_shapes",
+      "find_bee_in_painting"
+    ],
+    "difficulty": 2,
+    "line1": "명화 속 꽃의 색과 모양 살펴보고 꿀벌 찾기",
+    "line2": "얀 브뤼헐의 《꽃바구니와 꽃병》에서 꽃잎의 색과 모양을 살펴보고 꽃 사이에 있는 꿀벌을 찾아봅니다.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 명화를 펼치면 그림 쪽으로 시선을 돌립니다."
+      },
+      {
+        "value": 2,
+        "label": "교사가 꽃 한 송이를 가리키면 그 꽃을 바라봅니다."
+      },
+      {
+        "value": 3,
+        "label": "교사가 꽃 두 송이를 차례로 짚으면 두 꽃을 번갈아 봅니다."
+      },
+      {
+        "value": 4,
+        "label": "그림에서 마음에 드는 꽃을 골라 손가락으로 가리킵니다."
+      },
+      {
+        "value": 5,
+        "label": "선택한 꽃의 색을 말하거나 손짓으로 꽃잎 모양을 따라 그립니다."
+      },
+      {
+        "value": 6,
+        "label": "교사가 제시한 색이나 꽃잎 모양을 단서로 다른 꽃을 찾아 가리킵니다."
+      },
+      {
+        "value": 7,
+        "label": "교사가 꿀벌이 있는 쪽을 알려주면 그 주변의 꽃을 살펴 꿀벌을 찾습니다."
+      },
+      {
+        "value": 8,
+        "label": "꽃잎과 꽃 사이를 스스로 훑어보며 꿀벌을 찾고 어느 꽃 가까이에 있는지 짚어 보입니다."
+      }
+    ]
+  },
+  "item6": {
+    "domain": "motor",
+    "skill": "fine_motor",
+    "subSkills": [
+      "finger_control",
+      "manipulation"
+    ],
+    "observableBehaviors": [
+      "stamp_petals_with_swab",
+      "print_flowers_with_crumpled_paper",
+      "attach_cutout_bee"
+    ],
+    "difficulty": 2,
+    "line1": "면봉과 구긴 종이로 꽃을 찍고 꿀벌 오려 붙이기",
+    "line2": "면봉과 구긴 종이에 물감을 묻혀 A3 명화 배경에 꽃을 표현하고 꿀벌 그림을 오려 원하는 위치에 붙입니다.",
+    "options": [
+      {
+        "value": 1,
+        "label": "교사가 면봉이나 구긴 종이로 꽃잎을 찍으면 종이에 생긴 자국을 바라봅니다."
+      },
+      {
+        "value": 2,
+        "label": "교사가 도구를 가까이 두면 면봉이나 구긴 종이를 잡아봅니다."
+      },
+      {
+        "value": 3,
+        "label": "교사와 함께 도구를 눌렀다 떼며 물감 자국을 남깁니다."
+      },
+      {
+        "value": 4,
+        "label": "면봉이나 구긴 종이에 물감을 묻혀 종이 위에 스스로 찍습니다."
+      },
+      {
+        "value": 5,
+        "label": "찍는 위치를 옮겨 가며 여러 자국을 모아 꽃 한 송이를 표현합니다."
+      },
+      {
+        "value": 6,
+        "label": "면봉과 구긴 종이를 번갈아 사용해 모양이 다른 꽃잎을 찍습니다."
+      },
+      {
+        "value": 7,
+        "label": "명화 배경에 꽃을 더하고 교사가 오려 준 꿀벌이나 함께 오린 꿀벌을 원하는 곳에 붙입니다."
+      },
+      {
+        "value": 8,
+        "label": "꽃잎에 맞게 도구와 색을 골라 꽃밭을 꾸미고 꿀벌 그림의 둘레를 따라 오려 선택한 꽃에 붙입니다."
+      }
     ]
   }
 }
