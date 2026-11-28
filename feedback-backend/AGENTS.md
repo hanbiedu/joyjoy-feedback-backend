@@ -4,10 +4,10 @@ When the user says **커리큘럼 작성**, follow the shared [joyjoy-curriculum
 
 - Work only in `feedback-backend` and `feedback-front`; preserve existing project and Git layouts.
 - Missing runtime JSON is a normal creation case. Generate `feedback-front/parents/text/{year}/lessonN.json` and `feedback-backend/items/itemN.json` from complete existing examples. Use the lesson file in the explicitly requested year folder as the runtime target.
-- Run `npm run validate-curriculum -- --month N --year YYYY --preflight` before authoring and strict `npm run validate-curriculum -- --month N --year YYYY` after authoring.
+- Run the project strict JSON validator preflight before authoring and strict validation after authoring. This checkout has no `validate-curriculum` npm command; do not claim it ran unless a validator is provided and executed.
 - Use the taxonomy in `feedback-backend/items/development_taxonomy.json` and obtain an independent read-only AI review. Never publish after failed validation or incomplete/failed review.
 - Lesson JSON is local output only: do not commit, push, or upload it. Report its exact path.
-- Only the verified target `items/itemN.json` may be published. Use `npm run publish-curriculum-item -- --month N --review-pass` only after independent review PASS and creation of the matching SHA-bound review receipt in the OS temp directory. The helper checks the receipt's item hash, reruns strict validation, and creates a uniquely named temporary branch/worktree based on fetched `origin/main`; only the target item is staged, committed, and pushed to main. Preserve local main and all worktree changes. Never force, reset, or rebase.
+- Generate and strictly validate the requested `items/itemN.json`, obtain an independent AI review PASS, and verify that the OS-temp review receipt matches the item JSON SHA-256. This repository has no `publish-curriculum-item` npm command or Git publication helper. After these checks pass, the user performs the commit and push from `main`, staging only the requested item JSON.
 - Stop on permission, protection, target-content conflict, remote-race, or push-rejection errors. Never include unrelated files, local-only commits, or setup files in a publication. Do not alter, move, merge, delete, initialize, or reconfigure Git repositories.
 
 ## Curriculum authoring rules
@@ -29,14 +29,7 @@ When the user says **커리큘럼 작성**, follow the shared [joyjoy-curriculum
 
 ## Git automation rules
 
-The repository-root `AGENTS.md` Git automation rules apply here as well. In particular:
-
-- Before Git work, inspect status, fetch `origin`, and verify the repository root. Preserve existing changes, stashes, untracked files, and worktrees.
-- Do not publish from the existing local `main`; use a separate worktree based on the latest `origin/main`.
-- Stage only explicitly requested paths. Never use `git add .`, `git add -A`, force push, hard reset, or clean.
-- Stop publication if the remote changes or a conflict occurs; do not resolve conflicts by overwriting files.
-- For curriculum work, keep lesson JSON local. Publish item JSON only after strict validation, independent AI review, preservation checks, and matching SHA-256 verification.
-- Follow the root instructions for fetch-before-push, remote verification, Codex network-blocked push handoff, safe local-main handling, and final Git reporting.
+The repository-root `AGENTS.md` Git automation rules apply here as well. Work on `main` at the canonical `feedback-clean` path. Do not create or use another branch, worktree, or temporary repository. Never use `git add .`, `git add -A`, or force-push. Keep lesson JSON local; when the user performs a manual commit and push, stage only the explicitly requested item JSON.
 
 ## Short curriculum command activation
 

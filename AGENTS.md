@@ -6,7 +6,7 @@ Work only in `feedback-backend` and `feedback-front`. Missing runtime JSON is a 
 
 Run validator preflight before authoring and strict validation after both target files exist. Use the actual taxonomy and obtain an independent read-only AI review. Never publish after a failed validation or incomplete/failed review.
 
-Lesson JSON is local output only: never commit, push, or upload it. Only the verified target item JSON may be published, through `npm run publish-curriculum-item -- --month N --review-pass`, after a matching local AI review receipt is present in the OS temp directory. The publisher verifies the receipt against the current item hash, revalidates, then uses a temporary branch and worktree based on fetched `origin/main`; it commits and pushes only the target item. Preserve local main and all local changes. Stop on ambiguous ownership, GitHub permission/protection issues, remote target changes, extra files, conflicts, or push rejection. Never force, reset, rebase, or change Git structure.
+Lesson JSON is local output only: never commit, push, or upload it. Generate and strictly validate the requested item JSON, obtain an independent AI review PASS, and verify that its OS-temp review receipt matches the item JSON SHA-256. This repository has no `publish-curriculum-item` npm command or Git publication helper. After those checks pass, provide the item path and exact manual Git commands; the user performs the commit and push from `main`, staging only the requested item JSON. Never force-push, reset, or clean the repository.
 
 
 ## Curriculum authoring rules
@@ -30,36 +30,24 @@ Lesson JSON is local output only: never commit, push, or upload it. Only the ver
 
 Apply these rules to every Git task in this repository:
 
-- At the start, inspect `git status` and run `git fetch origin`; confirm the actual repository root with `git rev-parse --show-toplevel`.
-- Protect all pre-existing uncommitted changes, stashes, untracked files, and separate worktrees. Do not overwrite or remove them.
-- If local commits are absent from the remote, do not merge them automatically.
-- Never commit or push directly from the existing local `main`. Create a separate worktree based on the latest `origin/main` for changes that will be published.
-- Limit changes and commits to files explicitly requested. Stage paths individually; never use `git add .` or `git add -A`.
-- Never use `git push --force`, `git reset --hard`, or `git clean`.
-- Fetch immediately before pushing. If the remote commit changed since the work was based on it, stop automatic push and report the change.
-- On conflicts, preserve both sides and stop for review; never overwrite a conflicted file by assumption.
+- The canonical working path is `E:/한비에듀/feedback-clean`. Do not modify the existing `E:/한비에듀/feedback` folder.
+- Use the `main` branch only. Do not create or use another branch, worktree, or temporary repository.
+- At the start of work, run `git pull --ff-only origin main`. If synchronization fails, stop the task without making changes.
+- Limit changes and commits to files explicitly requested. Stage each requested path individually; never use `git add .` or `git add -A`.
+- Never force-push. Do not reset or clean the repository.
+- After a successful push, verify that local `HEAD` and `origin/main` point to the same commit.
 
 ### Curriculum Git workflow
 
 - Keep `lessonN.json` local; never commit, push, or upload it.
+- For a request to push `itemN.json`, commit and push only that requested item file.
 - Publish `itemN.json` only after the strict JSON validator and an independent AI review both PASS.
 - Verify existing curriculum data is preserved and no non-target file is included in the commit.
 - Run the project's strict validator and verify that the SHA-256 reviewed by AI matches the exact item file being published.
 
-### GitHub publication and local main
-
-1. Confirm the latest `origin/main` before starting.
-2. Make requested changes in a separate worktree based on that revision.
-3. Validate the change and commit only requested files.
-4. Run `git fetch origin` immediately before push.
-5. Push normally only if `origin/main` has not changed; never force push.
-6. After a successful push, verify the remote commit.
-7. If Codex network policy blocks push, preserve the validated commit and provide the exact PowerShell commands for the user to push it.
-8. After push, check whether existing local `main` is synchronized with `origin/main`. Do not automatically synchronize local `main` when it is unsafe; report why and any manual step needed.
-
 ### Git task reporting
 
-Report the files changed, tests and validation, commit hash when applicable, push result, local `main` versus `origin/main` status, and remaining manual steps. If this request explicitly prohibits commit or push, do neither and state that clearly.
+Report the files changed, validation result, commit hash when applicable, push result, and whether local `HEAD` matches `origin/main`. If this request explicitly prohibits commit or push, do neither and state that clearly.
 
 ## Short curriculum command activation
 
