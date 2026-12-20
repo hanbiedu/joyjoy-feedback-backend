@@ -1031,6 +1031,174 @@
     }
   },
 
+  "12-4": {
+  "item1": {
+    "domain": "sensory",
+    "skill": "tactile",
+    "subSkills": [
+      "tactile_exploration",
+      "texture_response",
+      "pressure_exploration"
+    ],
+    "observableBehaviors": [
+      "touch_pompom",
+      "squeeze_pompom",
+      "stroke_pompom",
+      "repeat_tactile_exploration"
+    ],
+    "difficulty": 1,
+    "line1": "① 폭신폭신 하얀 눈송이 탐색하기",
+    "line2": "눈송이 폼폼이를 만지고 쥐었다 펴며 부드러운 촉감을 탐색했어요.",
+    "options": [
+      {"value": 1, "label": "교사가 보여주는 눈송이를 바라보았어요."},
+      {"value": 2, "label": "눈송이가 가까이 오자 손을 뻗었어요."},
+      {"value": 3, "label": "눈송이를 손끝으로 살짝 만져보았어요."},
+      {"value": 4, "label": "눈송이를 손바닥으로 감싸 쥐어보았어요."},
+      {"value": 5, "label": "눈송이를 쥐었다 펴며 촉감을 탐색했어요."},
+      {"value": 6, "label": "눈송이를 누르고 문지르며 부드러운 촉감을 경험했어요."},
+      {"value": 7, "label": "눈송이를 양손으로 만지고 굴리며 탐색했어요."},
+      {"value": 8, "label": "눈송이를 쥐고 누르고 문지르는 방법을 스스로 바꾸며 탐색했어요."}
+    ]
+  },
+  "item2": {
+    "domain": "motor",
+    "skill": "hand_eye_coordination",
+    "subSkills": [
+      "object_targeting",
+      "placement_control",
+      "visual_motor_integration"
+    ],
+    "observableBehaviors": [
+      "grasp_shovel",
+      "scoop_pompoms",
+      "carry_pompoms",
+      "empty_shovel"
+    ],
+    "difficulty": 2,
+    "line1": "② 삽으로 눈송이 모으기",
+    "line2": "삽으로 눈송이를 퍼 담고 옮기며 눈과 손의 협응력을 경험했어요.",
+    "options": [
+      {"value": 1, "label": "교사가 삽으로 눈송이를 퍼 담는 모습을 바라보았어요."},
+      {"value": 2, "label": "삽에 관심을 보이며 손을 뻗었어요."},
+      {"value": 3, "label": "교사의 도움을 받아 삽을 움직여보았어요."},
+      {"value": 4, "label": "삽으로 눈송이를 퍼 담아보았어요."},
+      {"value": 5, "label": "삽에 담긴 눈송이를 다른 곳으로 옮겼어요."},
+      {"value": 6, "label": "눈송이를 퍼 담고 쏟는 동작을 반복했어요."},
+      {"value": 7, "label": "눈송이의 위치에 맞추어 삽의 방향을 조절했어요."},
+      {"value": 8, "label": "삽의 방향과 기울기를 조절하며 눈송이를 원하는 곳에 모았어요."}
+    ]
+  },
+  "item3": {
+    "domain": "motor",
+    "skill": "fine_motor",
+    "subSkills": [
+      "manipulation",
+      "finger_control",
+      "finger_strength"
+    ],
+    "observableBehaviors": [
+      "grasp_snowball_maker",
+      "open_close_tool",
+      "pick_up_pompom",
+      "transfer_pompom"
+    ],
+    "difficulty": 3,
+    "line1": "③ 쏙쏙! 눈송이 옮기기",
+    "line2": "눈 만들기 도구를 벌리고 오므리며 눈송이를 집어 옮겨보았어요.",
+    "options": [
+      {"value": 1, "label": "교사가 도구로 눈송이를 집는 모습을 바라보았어요."},
+      {"value": 2, "label": "눈 만들기 도구에 손을 뻗어 만져보았어요."},
+      {"value": 3, "label": "교사의 도움을 받아 도구를 벌리고 오므려보았어요."},
+      {"value": 4, "label": "도구를 스스로 벌렸다 오므려보았어요."},
+      {"value": 5, "label": "도구로 눈송이를 집어 올렸어요."},
+      {"value": 6, "label": "눈송이를 집어 다른 위치로 옮겼어요."},
+      {"value": 7, "label": "도구의 위치를 조절하며 눈송이를 반복해서 옮겼어요."},
+      {"value": 8, "label": "도구를 벌리고 오므리는 힘과 방향을 조절하며 눈송이를 원하는 곳으로 옮겼어요."}
+    ]
+  },
+  "item4": {
+    "domain": "motor",
+    "skill": "body_control",
+    "subSkills": [
+      "movement_scaling",
+      "direction_control"
+    ],
+    "observableBehaviors": [
+      "release_pompom",
+      "throw_pompom",
+      "retrieve_pompom",
+      "throw_pompom_toward_target"
+    ],
+    "difficulty": 2,
+    "line1": "④ 폴짝폴짝! 신나는 눈싸움",
+    "line2": "눈송이 폼폼이를 던지고 바구니에 넣어보며 신체 움직임을 즐겼어요.",
+    "options": [
+      {"value": 1, "label": "교사가 눈송이를 던지는 모습을 바라보았어요."},
+      {"value": 2, "label": "움직이는 눈송이를 시선으로 따라보았어요."},
+      {"value": 3, "label": "눈송이를 손에 쥐었다가 놓아보았어요."},
+      {"value": 4, "label": "팔을 움직여 눈송이를 앞으로 던져보았어요."},
+      {"value": 5, "label": "눈송이를 던지고 다시 주우며 놀이를 반복했어요."},
+      {"value": 6, "label": "바구니를 향해 눈송이를 던져보았어요."},
+      {"value": 7, "label": "목표 위치에 맞추어 팔의 움직임과 방향을 조절했어요."},
+      {"value": 8, "label": "눈송이를 던지는 힘과 방향을 조절하며 여러 위치의 목표물을 향해 던졌어요."}
+    ]
+  },
+  "item5": {
+    "domain": "sensory",
+    "skill": "multisensory",
+    "subSkills": [
+      "tactile_visual_integration"
+    ],
+    "observableBehaviors": [
+      "dip_pompom_in_paint",
+      "stamp_pompom",
+      "roll_pompom",
+      "observe_paint_marks"
+    ],
+    "difficulty": 2,
+    "line1": "⑤ 콕콕! 알록달록 눈송이",
+    "line2": "눈송이 폼폼이에 물감을 묻혀 찍고 굴리며 색과 촉감, 다양한 물감 자국을 탐색했어요.",
+    "options": [
+      {"value": 1, "label": "교사가 눈송이에 물감을 묻히는 모습을 바라보았어요."},
+      {"value": 2, "label": "물감이 묻은 눈송이의 색에 관심을 보였어요."},
+      {"value": 3, "label": "교사의 도움을 받아 눈송이로 물감을 찍어보았어요."},
+      {"value": 4, "label": "물감이 묻은 눈송이를 종이 위에 찍어보았어요."},
+      {"value": 5, "label": "눈송이에 물감을 묻혀 반복해서 찍었어요."},
+      {"value": 6, "label": "눈송이를 찍고 굴리며 서로 다른 자국을 탐색했어요."},
+      {"value": 7, "label": "여러 색의 물감을 사용하며 색과 무늬의 변화를 살펴보았어요."},
+      {"value": 8, "label": "물감의 색과 눈송이를 움직이는 방법을 스스로 바꾸며 다양한 표현을 즐겼어요."}
+    ]
+  },
+  "item6": {
+    "domain": "motor",
+    "skill": "hand_eye_coordination",
+    "subSkills": [
+      "object_targeting",
+      "placement_control",
+      "visual_motor_integration"
+    ],
+    "observableBehaviors": [
+      "look_at_snowman",
+      "select_paint_color",
+      "stamp_snowman_clothes",
+      "decorate_snowman"
+    ],
+    "difficulty": 3,
+    "line1": "⑥ 눈사람에게 따뜻한 옷 입혀주기",
+    "line2": "눈사람의 모자, 목도리, 장갑, 외투를 물감으로 자유롭게 꾸며보았어요.",
+    "options": [
+      {"value": 1, "label": "교사가 보여주는 눈사람 그림을 바라보았어요."},
+      {"value": 2, "label": "눈사람 그림과 물감에 관심을 보였어요."},
+      {"value": 3, "label": "교사의 도움을 받아 눈사람 그림 위에 물감을 찍어보았어요."},
+      {"value": 4, "label": "눈사람 그림 위에 스스로 물감을 찍었어요."},
+      {"value": 5, "label": "눈사람의 모자나 목도리 위치에 물감을 표현했어요."},
+      {"value": 6, "label": "눈사람의 여러 옷에 물감을 찍으며 꾸며보았어요."},
+      {"value": 7, "label": "원하는 물감 색을 선택하여 눈사람의 옷을 꾸몄어요."},
+      {"value": 8, "label": "눈사람의 옷에 따라 색과 표현 방법을 자유롭게 선택하며 자신만의 작품을 완성했어요."}
+    ]
+  }
+},
+
   "12-5": {
   "item1": {
     "domain": "cognition",
@@ -1559,6 +1727,173 @@
       {"value": 6, "label": "꾸미고 싶은 부분을 선택하여 색칠하거나 초콜릿을 뿌렸어요."},
       {"value": 7, "label": "과자집의 각 부분에 사용할 색깔과 장식 위치를 정하여 꾸몄어요."},
       {"value": 8, "label": "자신이 원하는 과자집의 모습을 생각하며 색깔과 장식 위치, 꾸미는 순서를 선택하고 완성했어요."}
+    ]
+  }
+},
+"12-8": {
+  "item1": {
+    "domain": "cognition",
+    "skill": "language_cognition",
+    "subSkills": [
+      "concept_understanding",
+      "vocabulary_connection"
+    ],
+    "observableBehaviors": [
+      "observe_pompom",
+      "identify_snow",
+      "describe_snow_properties",
+      "describe_winter_weather"
+    ],
+    "difficulty": 3,
+    "line1": "① 하얀 눈이 내려요",
+    "line2": "눈송이 폼폼이를 탐색하고 눈이 내리는 모습을 표현하며 겨울철 날씨와 눈의 특징을 알아보았어요.",
+    "options": [
+      {"value": 1, "label": "교사가 보여주는 눈송이를 바라보았어요."},
+      {"value": 2, "label": "눈송이를 만지며 교사의 설명에 관심을 보였어요."},
+      {"value": 3, "label": "교사를 따라 눈송이 또는 눈이라는 단어를 표현했어요."},
+      {"value": 4, "label": "눈송이의 색이나 모양을 말했어요."},
+      {"value": 5, "label": "눈송이를 뿌리며 눈이 내리는 모습을 표현했어요."},
+      {"value": 6, "label": "눈과 겨울에 관련된 특징을 두 가지 이상 표현했어요."},
+      {"value": 7, "label": "겨울철 날씨와 눈이 내리는 모습을 연결하여 이야기했어요."},
+      {"value": 8, "label": "겨울철 날씨와 눈의 특징을 자신의 경험과 연결하여 설명했어요."}
+    ]
+  },
+  "item2": {
+    "domain": "motor",
+    "skill": "hand_eye_coordination",
+    "subSkills": [
+      "object_targeting",
+      "placement_control",
+      "visual_motor_integration"
+    ],
+    "observableBehaviors": [
+      "scoop_pompoms",
+      "push_pompoms",
+      "adjust_shovel_direction",
+      "clear_snow_path"
+    ],
+    "difficulty": 3,
+    "line1": "② 꼬마 제설 작업반",
+    "line2": "삽으로 눈송이를 퍼 담고 밀어내며 눈이 쌓인 길을 만들어보았어요.",
+    "options": [
+      {"value": 1, "label": "교사가 삽으로 눈송이를 치우는 모습을 바라보았어요."},
+      {"value": 2, "label": "교사의 도움을 받아 삽을 움직여보았어요."},
+      {"value": 3, "label": "삽으로 눈송이를 퍼 담았어요."},
+      {"value": 4, "label": "삽을 움직여 눈송이를 한곳에 모았어요."},
+      {"value": 5, "label": "눈송이를 퍼 담고 옮기는 동작을 반복했어요."},
+      {"value": 6, "label": "눈송이의 위치에 따라 삽의 방향을 조절했어요."},
+      {"value": 7, "label": "눈송이를 양쪽으로 밀어내며 사람들이 지나갈 길을 만들었어요."},
+      {"value": 8, "label": "삽의 방향과 기울기를 조절하며 원하는 모양의 길과 눈 언덕을 만들었어요."}
+    ]
+  },
+  "item3": {
+    "domain": "motor",
+    "skill": "fine_motor",
+    "subSkills": [
+      "manipulation",
+      "finger_control",
+      "finger_strength"
+    ],
+    "observableBehaviors": [
+      "open_close_tool",
+      "pick_up_pompom",
+      "transfer_pompom",
+      "adjust_grip_pressure"
+    ],
+    "difficulty": 4,
+    "line1": "③ 눈송이 옮기기 미션",
+    "line2": "눈 만들기 도구로 눈송이를 집어 옮기고 옮긴 눈송이의 개수를 세어보았어요.",
+    "options": [
+      {"value": 1, "label": "교사가 도구로 눈송이를 옮기는 모습을 바라보았어요."},
+      {"value": 2, "label": "교사의 도움을 받아 도구를 벌리고 오므려보았어요."},
+      {"value": 3, "label": "도구를 스스로 벌리고 오므렸어요."},
+      {"value": 4, "label": "도구로 눈송이를 집어 올렸어요."},
+      {"value": 5, "label": "눈송이를 원하는 위치로 옮겼어요."},
+      {"value": 6, "label": "여러 개의 눈송이를 차례로 집어 옮겼어요."},
+      {"value": 7, "label": "도구의 위치와 힘을 조절하며 정해진 개수의 눈송이를 옮겼어요."},
+      {"value": 8, "label": "눈송이의 위치에 따라 도구의 방향과 힘을 스스로 조절하며 능숙하게 옮겼어요."}
+    ]
+  },
+  "item4": {
+    "domain": "motor",
+    "skill": "body_control",
+    "subSkills": [
+      "movement_scaling",
+      "direction_control"
+    ],
+    "observableBehaviors": [
+      "throw_pompom",
+      "throw_toward_target",
+      "adjust_throwing_force",
+      "adjust_throwing_direction"
+    ],
+    "difficulty": 3,
+    "line1": "④ 신나는 눈싸움",
+    "line2": "눈송이 폼폼이를 가까운 곳과 먼 곳에 던지며 움직임의 힘과 방향을 조절했어요.",
+    "options": [
+      {"value": 1, "label": "교사가 눈송이를 던지는 모습을 바라보았어요."},
+      {"value": 2, "label": "눈송이를 손에 쥐고 팔을 움직여보았어요."},
+      {"value": 3, "label": "눈송이를 앞으로 던졌어요."},
+      {"value": 4, "label": "가까운 바구니를 향해 눈송이를 던졌어요."},
+      {"value": 5, "label": "목표물의 위치를 바라보며 눈송이를 반복해서 던졌어요."},
+      {"value": 6, "label": "가까운 곳과 먼 곳에 따라 던지는 힘을 다르게 표현했어요."},
+      {"value": 7, "label": "목표물의 위치에 맞추어 팔의 방향과 움직임의 크기를 조절했어요."},
+      {"value": 8, "label": "목표물의 거리와 방향에 따라 던지는 힘과 자세를 스스로 조절했어요."}
+    ]
+  },
+  "item5": {
+    "domain": "sensory",
+    "skill": "visual",
+    "subSkills": [
+      "color_discrimination",
+      "visual_attention"
+    ],
+    "observableBehaviors": [
+      "select_paint_color",
+      "stamp_pompom",
+      "overlap_paint_colors",
+      "observe_color_changes"
+    ],
+    "difficulty": 3,
+    "line1": "⑤ 알록달록 색깔 눈송이",
+    "line2": "눈송이에 여러 가지 색의 물감을 묻혀 찍고 굴리며 색과 무늬의 변화를 관찰했어요.",
+    "options": [
+      {"value": 1, "label": "교사가 보여주는 물감과 눈송이를 바라보았어요."},
+      {"value": 2, "label": "여러 가지 물감 색에 관심을 보였어요."},
+      {"value": 3, "label": "원하는 물감 색을 선택하여 눈송이로 찍어보았어요."},
+      {"value": 4, "label": "서로 다른 두 가지 이상의 색으로 찍기 놀이를 했어요."},
+      {"value": 5, "label": "눈송이를 찍거나 굴리며 서로 다른 무늬를 표현했어요."},
+      {"value": 6, "label": "두 가지 색을 겹쳐 찍으며 색의 변화를 관찰했어요."},
+      {"value": 7, "label": "겹쳐 찍은 물감의 색이 어떻게 변했는지 표현했어요."},
+      {"value": 8, "label": "원하는 색의 변화를 표현하기 위해 물감 색과 찍는 방법을 스스로 선택했어요."}
+    ]
+  },
+  "item6": {
+    "domain": "motor",
+    "skill": "hand_eye_coordination",
+    "subSkills": [
+      "object_targeting",
+      "placement_control",
+      "visual_motor_integration"
+    ],
+    "observableBehaviors": [
+      "select_clothing_area",
+      "choose_paint_color",
+      "create_paint_patterns",
+      "decorate_snowman_clothes"
+    ],
+    "difficulty": 4,
+    "line1": "⑥ 눈사람 패션 디자이너",
+    "line2": "눈사람의 모자, 목도리, 장갑, 외투에 원하는 색과 무늬를 표현하며 특별한 겨울옷을 꾸며보았어요.",
+    "options": [
+      {"value": 1, "label": "눈사람 교재와 교사가 꾸미는 모습을 바라보았어요."},
+      {"value": 2, "label": "교사의 도움을 받아 눈사람의 옷에 물감을 찍었어요."},
+      {"value": 3, "label": "눈사람의 옷에 원하는 색의 물감을 표현했어요."},
+      {"value": 4, "label": "모자와 목도리를 구분하여 각각 꾸며보았어요."},
+      {"value": 5, "label": "여러 종류의 겨울옷에 서로 다른 색을 표현했어요."},
+      {"value": 6, "label": "눈송이 폼폼이를 이용하여 점이나 줄무늬를 표현했어요."},
+      {"value": 7, "label": "옷의 모양과 공간에 맞추어 물감의 색과 무늬를 조절했어요."},
+      {"value": 8, "label": "옷마다 원하는 색과 무늬를 계획하고 다양한 표현 방법을 활용하여 자신만의 겨울옷을 완성했어요."}
     ]
   }
 }
